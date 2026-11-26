@@ -1,0 +1,15 @@
+# Local DingTalk installation and archived smoke-test attachment
+/DingDing/
+/xiaosu_bot_42077366.py
+
+# Local credentials, environments, and runtime output
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+logs/
+/xiaosu/data/
+dingtalk-inbox-*.sqlite3*
+dingtalk-inbox-*.lock
